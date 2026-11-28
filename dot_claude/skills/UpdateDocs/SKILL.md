@@ -26,4 +26,5 @@ tags:
 	- you may delete and trim docs to be most relevant - always aim for high-signal
 - avoid putting number for specific runs or transient results - these end up stale nearly immediately. Save these for handoff docs
 - Actively manage the documentation surface. We don't want a huge surface where you end up reading a lot just to figure out a piece of information - instead keep the surface small, use links when necessary, and only include information that is either always important to know, or would be hard to figure out without having it documented explicitly. 
-- Avoid excessive inline comments/docstrings that explain things already in docs. Docstring should be short and direct - aiming for readability as the highest priority
+- Avoid excessive inline comments/docstrings that explain things already in docs. Docstring should be short and direct - aiming for readability as the highest priority.
+- Inline comments should be almost nonexistent. Code should be self-documenting
